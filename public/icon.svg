@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="96" fill="#0A192F"/>
+  <rect x="24" y="24" width="464" height="464" rx="76" fill="none" stroke="#1E3A5F" stroke-width="6"/>
+  <!-- Bus Body -->
+  <rect x="108" y="104" width="296" height="256" rx="34" fill="#112240" stroke="#64FFDA" stroke-width="14"/>
+  <!-- Destination Header -->
+  <rect x="148" y="130" width="216" height="32" rx="8" fill="#EF5350"/>
+  <!-- Windshield -->
+  <rect x="134" y="178" width="244" height="104" rx="14" fill="#0A192F" stroke="#64FFDA" stroke-width="8"/>
+  <line x1="256" y1="178" x2="256" y2="282" stroke="#64FFDA" stroke-width="6" stroke-opacity="0.5"/>
+  <!-- Headlights -->
+  <circle cx="156" cy="318" r="16" fill="#FFF9C4"/>
+  <circle cx="356" cy="318" r="16" fill="#FFF9C4"/>
+  <!-- Grille -->
+  <rect x="204" y="308" width="104" height="20" rx="6" fill="#64FFDA" fill-opacity="0.85"/>
+  <!-- Wheels -->
+  <rect x="136" y="360" width="44" height="36" rx="10" fill="#64FFDA"/>
+  <rect x="332" y="360" width="44" height="36" rx="10" fill="#64FFDA"/>
+  <!-- Side Mirrors -->
+  <rect x="78" y="182" width="20" height="56" rx="8" fill="#64FFDA"/>
+  <rect x="414" y="182" width="20" height="56" rx="8" fill="#64FFDA"/>
+  <!-- Maintenance Badge -->
+  <circle cx="388" cy="378" r="56" fill="#EF5350" stroke="#0A192F" stroke-width="10"/>
+  <path d="M368 398l40-40M366 364l10-10a16 16 0 0 1 20 20l-10 10M400 398l10-10a16 16 0 0 1-20-20l-10 10" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>

@@ -1,0 +1,8 @@
+{
+  "name": "A&B LINER INC. - Bus Maintenance",
+  "description": "Mobile-first, offline-capable bus shop and fleet maintenance tracker for A&B LINER INC. staff.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
